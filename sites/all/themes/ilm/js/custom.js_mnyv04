@@ -1,0 +1,17 @@
+(function($){
+
+$(document).ready(function() {
+
+	$('.bxslider').bxSlider({
+        auto: true,
+        mode:'fade',
+        controls: true
+    });
+    
+$(document).on('contextmenu', 'img', function(){return false;});
+    
+    $('.btn-navbar').click(function(){
+    	$('#superfish-1').removeClass('sf-menu');
+    });
+});
+}(jQuery));
